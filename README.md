@@ -119,21 +119,6 @@ The first two notebooks read only files with that prefix, so generated cleaned C
 
 Run cells in order within a fresh kernel for each notebook, then save the outputs. The notebooks resolve paths from either the repository root or `notebooks/`. Re-running export cells replaces their generated reports. Changing source data, cleaning rules, package versions, or boundary snapshots can change results; hashes and versions are recorded to help identify those changes.
 
-## Optional prediction app
-
-The optional Week 9 Streamlit app is **not included in this repository**. There is currently no `app.py` or exported inference pipeline, so there is no working app to launch from this checkout.
-
-If the app is added later, its setup must include a saved preprocessing/model pipeline and the inputs needed to construct the same features used during training. The current models require location and other fields beyond living area, bedrooms, bathrooms, and lot size. A four-input app would need a separately trained and evaluated model or a documented way to obtain the remaining inputs.
-
-Once an `app.py` and compatible saved pipeline have been implemented, the standard launch commands from the repository root are:
-
-```bash
-python -m pip install streamlit joblib
-python -m streamlit run app.py
-```
-
-These commands describe the future app workflow, not an available deliverable. See the [Streamlit run documentation](https://docs.streamlit.io/develop/api-reference/cli/run).
-
 ## Limitations
 
 April was inspected in earlier weeks, and later feature and regularization experiments reused historical validation months. Reported results are historical comparisons, not a newly untouched test estimate. A future uninspected period is needed for stronger confirmation.
